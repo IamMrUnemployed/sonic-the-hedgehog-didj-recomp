@@ -1,3 +1,5 @@
+![Sonic the Hedgehog Didj v2 launcher banner](Didj-Banner.png)
+
 # Sonic the Hedgehog (Didj) | Native PC Port v2.0
 
 **[Download v2.0.0 for Windows x64](https://github.com/IamMrUnemployed/sonic-the-hedgehog-didj-recomp/releases/latest)**
